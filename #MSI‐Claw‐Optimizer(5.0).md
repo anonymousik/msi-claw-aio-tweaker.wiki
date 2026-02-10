@@ -1,4 +1,4 @@
-MSI‐Claw‐Optimizer(5.0)
+#MSI‐Claw‐Optimizer(5.0)
 
 ## 🎯 KLUCZOWE ULEPSZENIA v5.0 vs v4.0
 
