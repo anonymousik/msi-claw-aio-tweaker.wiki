@@ -1,4 +1,8 @@
 # MSI CLAW OPTIMIZER 
+UPDATE: 5.0.0
+[INSTALLATION.md](https://github.com/user-attachments/files/25220437/INSTALLATION.md)
+[PROJECT_SUMMARY_v5.0.md](https://github.com/user-attachments/files/25220438/PROJECT_SUMMARY_v5.0.md)
+[QUICK_START.md](https://github.com/user-attachments/files/25220439/QUICK_START.md)
 
 ```
 MSI_Claw_Optimizer_v5.0/
