@@ -1,42 +1,6 @@
-# MSI CLAW OPTIMIZER 
-UPDATE: 5.0.0
-[INSTALLATION.md](https://github.com/user-attachments/files/25220437/INSTALLATION.md)
-[PROJECT_SUMMARY_v5.0.md](https://github.com/user-attachments/files/25220438/PROJECT_SUMMARY_v5.0.md)
-[QUICK_START.md](https://github.com/user-attachments/files/25220439/QUICK_START.md)
+MSI‐Claw‐Optimizer(5.0)
 
-```
-MSI_Claw_Optimizer_v5.0/
-├── 📄 MSI_Claw_Optimizer_v5.0_BOOTSTRAP.ps1  (682 linii)
-│   └─ Główny bootstrap z auto-diagnostyką i self-healing
-│
-├── 📄 install.ps1                             (294 linie)
-│   └─ Automatyczny instalator (one-liner installation)
-│
-├── 📄 config.json                             (92 linie)
-│   └─ Plik konfiguracji (profile, URLs, security settings)
-│
-├── 📂 modules/
-│   ├── Diagnostics.psm1                      (567 linii)
-│   │   └─ Auto-diagnostyka + auto-repair
-│   │
-│   └── Utils.psm1                            (462 linie)
-│       └─ Security functions (SHA256, sanitization, secure download)
-│
-├── 📖 README.md                               (455 linii)
-│   └─ Główna dokumentacja projektu (badges, features, roadmap)
-│
-├── 📖 INSTALLATION.md                         (557 linii)
-│   └─ Kompletna instrukcja instalacji i troubleshooting
-│
-└── 📖 QUICK_START.md                          (135 linii)
-    └─ Szybki przewodnik dla użytkownika (60s installation)
-```
-
-**TOTAL:** 10,109 linii kodu + dokumentacji
-
----
-
-## 🎯 KLUCZOWE ULEPSZENIA vs v4.0
+## 🎯 KLUCZOWE ULEPSZENIA v5.0 vs v4.0
 
 ### ✅ Bezpieczeństwo (Security-First)
 ```diff
