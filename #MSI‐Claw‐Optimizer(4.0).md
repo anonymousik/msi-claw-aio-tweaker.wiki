@@ -1,3 +1,5 @@
+MSI‐Claw‐Optimizer(4.0)
+
 ## 🚀 NOWE FUNKCJONALNOŚCI W WERSJI 4.0
 
 ### 1. System Automatycznych Backupów
